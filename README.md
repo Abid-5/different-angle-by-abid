@@ -2,6 +2,12 @@
 
 A cinematic photography portfolio for Abid Shahriar. The site is built as a personal visual journal for street photography, nature, macro work, reflections, moody edits, post-rain mornings, sunsets, human stories, and experiments.
 
+## Screenshots
+
+| Home | Gallery | Stories |
+| :---: | :---: | :---: |
+| ![Different Angle Home](docs/screenshots/home.webp) | ![Different Angle Gallery](docs/screenshots/gallery.webp) | ![Different Angle Stories](docs/screenshots/stories.webp) |
+
 ## Features
 
 - React + Vite + TypeScript
